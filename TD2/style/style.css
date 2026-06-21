@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    background-image: url("bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 15px;
+    padding: 20px;
+
+}
+
+.header {
+    text-align: center;
+    color: #333;   
+    margin-bottom: 20px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 8px;
+    padding: 15px;
+}   
+
+.header h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.header nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+    input[type="search"] {
+        padding: 5px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+    button[type="submit"] {
+        padding: 5px 10px;
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+}
+
+section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    justify-content: center;
+    
+
+}
+
+article {
+    background-color: rgba(182, 215, 221, 0.8);
+    padding: 15px;
+    border-radius: 8px;
+    width: auto;
+    text-align: center;
+    box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.3);
+}
+
